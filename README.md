@@ -2,6 +2,10 @@
 
 **Texelation** is a fast, flexible **text desktop environment** built for terminals. It pairs a headless server with a tcell-powered client, delivering a tmux-like experience with modern features: infinite persistent sessions, smooth animations, and full state restoration across server restarts.
 
+[![Watch the Texelation demo video](docs/media/texelation-demo.jpg)](https://framegrace.github.io/texelation/media/texelation-demo.mp4)
+
+*Click the image to watch the demo (2:40, no sound).*
+
 ## Requirements
 
 - **Go 1.24+** (for building from source)
